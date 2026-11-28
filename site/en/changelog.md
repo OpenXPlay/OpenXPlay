@@ -17,6 +17,37 @@ What changed in each OpenXPlay Relay release, newest first. The Android app and 
 
 The OpenXPlay iPhone app connects the iPhone to the head unit directly, without a relay. Like the relay, it shows CarPlay in the head unit’s browser, Carlink, CarLife or screen-casting receiver. Join the public beta through [openxplay.com](https://openxplay.com/en/) or the QR code on the [home page](/en/#iphone-app).
 
+## 0.2.7 {#v0-2-7}
+
+2026-11-28 · [Download](https://github.com/OpenXPlay/OpenXPlay-Relay/releases/tag/android-v0.2.7)
+
+Android app: CarPlay sound over CarLife, automatic Carlink Wi-Fi recovery, steering-wheel media keys for CarPlay, and a choice between wired and wireless CarLife in setup.
+
+**New**
+
+- Android app: with [CarLife](/en/carlife) output, CarPlay sound plays through the car, and the car's microphone is used for CarPlay.
+- Android app: [Carlink](/en/carlink) Wi-Fi recovery. The relay uses the head unit's Wi-Fi when the phone is already on it or joins it by itself, including on MIUI (Android 10/11), where the system Wi-Fi dialog cannot be answered. Otherwise it asks for that exact network for up to 45 s, then waits for you to switch in system Wi-Fi and continues by itself.
+- Android app: with Carlink output and Sound → *Car Bluetooth* off, the steering-wheel play/pause, next and previous keys control CarPlay.
+- Android app: CarLife setup lets you choose how this phone connects to the car, USB or Wi-Fi. USB CarLife uses a wireless iPhone; Wi-Fi CarLife works with a wireless or USB iPhone.
+- Android app: a *Honda Civic · USB* CarLife preset sends the picture at the size the head unit asks for.
+- Android app: NIO and JIYUE join the car catalogue. Tesla, NIO, ZEEKR and JIYUE browsers open the car page only with [Trusted HTTPS](/en/trusted-https); the app shows a notice on the home page and in the setup guide when it is not set up.
+
+**Changes**
+
+- Android app: on the relay phone the CarPlay page follows the system rotation lock, and turning the phone no longer restarts CarPlay. While CarPlay is running, Back on the home page goes to the launcher.
+- Android app: Carlink start keeps waiting for the head unit instead of failing after 60 s, and the screen stays on for up to 5 minutes while the link comes up. A failed Wi-Fi join is retried without repeating the Bluetooth exchange, and Carlink audio comes back after a reconnect.
+- Android app: wired CarLife finds the USB connection when the cable is plugged in after the app has started, after a reconnect, or after a quick replug.
+- Browser: with fullscreen on, car browsers that leave fullscreen by themselves no longer block taps and swipes.
+- Android app: the 13 experiments that were on by default are now standard behaviour and leave the Experimental page.
+- Android app: uploaded logs are kept for at most 30 days, and logs explain more failures.
+
+**Notes**
+
+- Includes everything in 0.2.7-beta.1, 0.2.7-beta.2 and 0.2.7-beta.3.
+- Existing CarLife configurations keep connecting automatically over USB or Wi-Fi. The Honda Civic preset has not yet been tested on a factory Civic.
+- Thanks to hellowalker for the Carlink, audio and media-key fixes in this release.
+- Full release notes: [GitHub Releases](https://github.com/OpenXPlay/OpenXPlay-Relay/releases/tag/android-v0.2.7).
+
 ## 0.2.6 {#v0-2-6}
 
 2026-11-04 · [Download](https://github.com/OpenXPlay/OpenXPlay-Relay/releases/tag/android-v0.2.6)

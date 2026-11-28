@@ -17,6 +17,37 @@ OpenXPlay Relay 每个版本的变化，最新的在最前面。安卓应用和 
 
 OpenXPlay iPhone App 让 iPhone 直接连接车机，不需要中继。和中继一样，它通过车机的浏览器、Carlink、CarLife 或投屏接收功能显示 CarPlay。可以通过 [openxplay.com](https://openxplay.com) 或[首页](/zh/#iphone-app)上的二维码加入公开测试。
 
+## 0.2.7 {#v0-2-7}
+
+2026-11-28 · [下载](https://github.com/OpenXPlay/OpenXPlay-Relay/releases/tag/android-v0.2.7)
+
+安卓应用：CarLife 可以播放 CarPlay 的声音，Carlink 的 Wi-Fi 连接会自动恢复，方向盘媒体键可以控制 CarPlay，CarLife 设置可以分别选择有线和无线连接。
+
+**新增**
+
+- 安卓应用：[CarLife](/zh/carlife) 输出时，CarPlay 的声音从车上播放，CarPlay 使用车上的麦克风。
+- 安卓应用：[Carlink](/zh/carlink) Wi-Fi 恢复。手机已连上车机 Wi-Fi，或系统自己连上时，中继直接使用这条连接；MIUI（Android 10/11）上无法点选的系统 Wi-Fi 弹窗也不再出现。否则中继会请求这个网络最多 45 秒，之后等你在系统 Wi-Fi 中切换，并自动继续。
+- 安卓应用：Carlink 输出且“声音 → 车辆蓝牙”关闭时，方向盘的播放/暂停、上一首和下一首可以控制 CarPlay。
+- 安卓应用：CarLife 设置可选择本机通过 USB 还是 Wi-Fi 连接车机。USB CarLife 使用无线连接的 iPhone；Wi-Fi CarLife 可使用无线或 USB 连接的 iPhone。
+- 安卓应用：CarLife 新增“本田思域 · USB”预设，按车机要求的尺寸发送画面。
+- 安卓应用：车型目录新增蔚来和极越。特斯拉、蔚来、极氪和极越的浏览器只能通过[可信 HTTPS](/zh/trusted-https) 打开车机页面；未配置时，应用会在首页和设置向导中提示。
+
+**变更**
+
+- 安卓应用：中继手机上的 CarPlay 页面跟随系统旋转锁定，转动手机不再让 CarPlay 重新连接；CarPlay 运行时，在首页按返回会回到桌面。
+- 安卓应用：Carlink 启动时会一直等待车机，不再 60 秒后失败；连接建立期间屏幕最多保持常亮 5 分钟。Wi-Fi 加入失败后会重试，不再重复蓝牙交换；重新连接后 Carlink 音频会恢复。
+- 安卓应用：有线 CarLife 在应用启动后再插线、重新连接或快速重新插拔时，都能识别 USB 连接。
+- 浏览器：打开全屏后，自行退出全屏的车机浏览器不再挡住点击和滑动。
+- 安卓应用：13 个默认开启的实验功能已成为正式功能，不再出现在实验功能页。
+- 安卓应用：上传的日志最多保留 30 天；日志记录更多失败原因。
+
+**说明**
+
+- 包含 0.2.7-beta.1、0.2.7-beta.2 和 0.2.7-beta.3 的全部内容。
+- 已有的 CarLife 配置仍会自动通过 USB 或 Wi-Fi 连接。“本田思域”预设尚未在原厂思域上测试。
+- 感谢 hellowalker 为本版本贡献的 Carlink、音频和媒体键修复。
+- 完整的更新说明见 [GitHub Releases](https://github.com/OpenXPlay/OpenXPlay-Relay/releases/tag/android-v0.2.7)。
+
 ## 0.2.6 {#v0-2-6}
 
 2026-11-04 · [下载](https://github.com/OpenXPlay/OpenXPlay-Relay/releases/tag/android-v0.2.6)
