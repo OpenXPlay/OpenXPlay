@@ -17,6 +17,37 @@ Qué cambió en cada versión de OpenXPlay Relay, de la más reciente a la más 
 
 La app OpenXPlay para iPhone conecta el iPhone directamente a la unidad principal, sin retransmisor. Igual que el retransmisor, muestra CarPlay en el navegador, Carlink, CarLife o el receptor de transmisión de la unidad principal. Únete a la beta pública a través de [openxplay.com](https://openxplay.com/es/) o con el código QR de la [página de inicio](/es/#iphone-app).
 
+## 0.2.7 {#v0-2-7}
+
+2026-11-28 · [Descargar](https://github.com/OpenXPlay/OpenXPlay-Relay/releases/tag/android-v0.2.7)
+
+App de Android: sonido de CarPlay por CarLife, recuperación automática del Wi-Fi en Carlink, botones multimedia del volante para CarPlay y elección entre CarLife por cable o inalámbrico en la configuración.
+
+**Novedades**
+
+- App de Android: con la salida [CarLife](/es/carlife), el sonido de CarPlay se reproduce en el auto y CarPlay usa el micrófono del auto.
+- App de Android: recuperación del Wi-Fi en [Carlink](/es/carlink). El retransmisor usa el Wi-Fi de la unidad principal cuando el teléfono ya está conectado a él o se conecta por su cuenta, también en MIUI (Android 10/11), donde no se puede responder al diálogo de Wi-Fi del sistema. Si no, pide esa red exacta durante hasta 45 s, luego espera a que cambies en el Wi-Fi del sistema y continúa por su cuenta.
+- App de Android: con la salida Carlink y Sound → *Car Bluetooth* desactivado, los botones de reproducir/pausa, siguiente y anterior del volante controlan CarPlay.
+- App de Android: en la configuración de CarLife puedes elegir cómo se conecta este teléfono al auto, por USB o por Wi-Fi. CarLife por USB usa un iPhone inalámbrico; CarLife por Wi-Fi funciona con un iPhone inalámbrico o por USB.
+- App de Android: un preajuste de CarLife *Honda Civic · USB* envía la imagen al tamaño que pide la unidad principal.
+- App de Android: NIO y JIYUE se suman al catálogo de autos. Los navegadores de Tesla, NIO, ZEEKR y JIYUE abren la página del auto solo con [HTTPS de confianza](/es/trusted-https); la app muestra un aviso en la pantalla de inicio y en el asistente de configuración cuando no está configurado.
+
+**Cambios**
+
+- App de Android: en el teléfono retransmisor, la página de CarPlay sigue el bloqueo de rotación del sistema, y girar el teléfono ya no reinicia CarPlay. Mientras CarPlay está en marcha, Atrás en la pantalla de inicio vuelve al launcher.
+- App de Android: el inicio de Carlink sigue esperando a la unidad principal en lugar de fallar a los 60 s, y la pantalla se mantiene encendida hasta 5 minutos mientras se establece la conexión. Una conexión Wi-Fi fallida se reintenta sin repetir el intercambio por Bluetooth, y el audio de Carlink vuelve después de una reconexión.
+- App de Android: CarLife por cable detecta la conexión USB cuando el cable se conecta después de iniciar la app, después de una reconexión o tras desconectarlo y conectarlo rápidamente.
+- Navegador: con la pantalla completa activada, los navegadores de auto que salen solos de la pantalla completa ya no bloquean toques ni deslizamientos.
+- App de Android: los 13 experimentos que venían activados de forma predeterminada ahora son comportamiento estándar y salen de la página Experimental.
+- App de Android: los registros subidos se guardan como máximo 30 días, y los registros explican más fallos.
+
+**Notas**
+
+- Incluye todo lo de 0.2.7-beta.1, 0.2.7-beta.2 y 0.2.7-beta.3.
+- Las configuraciones de CarLife existentes siguen conectándose automáticamente por USB o Wi-Fi. El preajuste Honda Civic aún no se ha probado en un Civic de fábrica.
+- Gracias a hellowalker por las correcciones de Carlink, audio y botones multimedia de esta versión.
+- Notas completas de la versión: [GitHub Releases](https://github.com/OpenXPlay/OpenXPlay-Relay/releases/tag/android-v0.2.7).
+
 ## 0.2.6 {#v0-2-6}
 
 2026-11-04 · [Descargar](https://github.com/OpenXPlay/OpenXPlay-Relay/releases/tag/android-v0.2.6)
