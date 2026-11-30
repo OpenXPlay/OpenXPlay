@@ -90,4 +90,4 @@ OpenXPlay работает через локальные подключения:
 
 ## Присоединяйтесь к сообществу {#join}
 
-Расскажите, как OpenXPlay работает с вашим головным устройством, сообщайте о проблемах или помогайте тестировать и развивать проект: [Discord](https://discord.gg/j3cKd5Tax), канал в Telegram [@openxplay_official](https://t.me/openxplay_official), группа QQ **627265786** и группа WeChat. QR-коды — на странице [Сообщество](/ru/community).
+Расскажите, как OpenXPlay работает с вашим головным устройством, сообщайте о проблемах или помогайте тестировать и развивать проект: [Discord](https://discord.gg/7RJbA8zsU), канал в Telegram [@openxplay_official](https://t.me/openxplay_official), группа QQ **627265786** и группа WeChat. QR-коды — на странице [Сообщество](/ru/community).

@@ -73,7 +73,7 @@ The two have different focuses. OpenXPlay gives head units that can't install ap
 
 Share how OpenXPlay works with your head unit, swap experiences, report problems, and help test and develop the project.
 
-- **Discord:** <https://discord.gg/j3cKd5Tax>
+- **Discord:** <https://discord.gg/7RJbA8zsU>
 - **Telegram channel:** [@openxplay_official](https://t.me/openxplay_official), our only official Telegram channel. `@openxplay` on Telegram was registered by someone else; the author does not know who runs it or why.
 - **QQ group:** 627265786
 - **WeChat group:** scan the QR code below
