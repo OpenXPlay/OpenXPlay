@@ -32,6 +32,7 @@ export const SITE_NAME = 'OpenXPlay'
 export const GITHUB_ORG = 'https://github.com/OpenXPlay'
 export const SUPPORT_EMAIL = 'support@openxplay.org'
 export const DISCORD_URL = 'https://discord.gg/j3cKd5Tax'
+export const TELEGRAM_URL = 'https://t.me/openxplay_official'
 
 export type LocaleKey = 'zh' | 'en' | 'ru' | 'es'
 

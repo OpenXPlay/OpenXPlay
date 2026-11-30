@@ -2,8 +2,8 @@
 # SPDX-FileCopyrightText: 2026 OpenXPlay.org
 # SPDX-License-Identifier: CC-BY-4.0
 # Created by riko chen on 2026-10-21
-title: 'Community: QQ, WeChat and Discord'
-description: Join the OpenXPlay community on QQ, WeChat or Discord to share how OpenXPlay works with your head unit, report problems, and help test and develop the project.
+title: 'Community: QQ, WeChat, Discord and Telegram'
+description: Join the OpenXPlay community on QQ, WeChat, Discord or Telegram to share how OpenXPlay works with your head unit, report problems, and help test and develop the project.
 breadcrumb: Community
 ---
 
@@ -18,6 +18,9 @@ Share how OpenXPlay works with your head unit, swap experiences, report problems
 | QQ group | 627265786, or scan the QR code below |
 | WeChat group | Scan the QR code below |
 | Discord | [discord.gg/j3cKd5Tax](https://discord.gg/j3cKd5Tax) |
+| Telegram channel | [@openxplay_official](https://t.me/openxplay_official), our only official Telegram channel |
+
+`@openxplay` on Telegram was registered by someone else; the author does not know who runs it or why.
 
 <div class="oxp-community-qr">
   <figure class="oxp-figure">

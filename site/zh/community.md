@@ -2,8 +2,8 @@
 # SPDX-FileCopyrightText: 2026 OpenXPlay.org
 # SPDX-License-Identifier: CC-BY-4.0
 # Created by riko chen on 2026-10-21
-title: 交流群：QQ 群、微信群和 Discord
-description: 加入 OpenXPlay 交流群（QQ 群、微信群、Discord），分享车机适配情况、反馈问题，参与项目测试与开发。
+title: 交流群：QQ 群、微信群、Discord 和 Telegram
+description: 加入 OpenXPlay 交流群（QQ 群、微信群、Discord、Telegram 频道），分享车机适配情况、反馈问题，参与项目测试与开发。
 breadcrumb: 交流群
 ---
 
@@ -18,6 +18,9 @@ breadcrumb: 交流群
 | QQ 交流群 | 627265786，或扫描下方二维码 |
 | 微信群 | 扫描下方二维码 |
 | Discord | [discord.gg/j3cKd5Tax](https://discord.gg/j3cKd5Tax) |
+| Telegram 频道 | [@openxplay_official](https://t.me/openxplay_official)，唯一的官方 Telegram 频道 |
+
+Telegram 上的 `@openxplay` 是其他人注册的，作者不清楚它的来历。
 
 <div class="oxp-community-qr">
   <figure class="oxp-figure">
