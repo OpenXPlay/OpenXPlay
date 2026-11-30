@@ -22,6 +22,7 @@ La app de Android 0.2.0 y el retransmisor Linux 0.1.6 tienen esta adaptación. C
 - CarPlay inalámbrico: la conexión USB ya usa la única VPN de Android.
 - *Car browser* como salida.
 - El Tesla conectado al punto de acceso del teléfono retransmisor (de 5 GHz si es posible) o a su red Wi-Fi Direct. *Use the car’s hotspot* no funciona: el punto de acceso del auto no le pasa la dirección al teléfono.
+- *Maximizar compatibilidad* (en algunos teléfonos *Ampliar compatibilidad*) desactivado en la configuración del punto de acceso del teléfono retransmisor: si está activado, el punto de acceso es más lento y la imagen se entrecorta con facilidad.
 - *Remain Connected in Drive* activado en la configuración de Wi-Fi del Tesla.
 
 ## Configúralo {#setup}

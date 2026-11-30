@@ -22,6 +22,7 @@ Android app 0.2.0 and Linux relay 0.1.6 have this adaptation. Please share how i
 - Wireless CarPlay: the USB connection already uses Android’s only VPN.
 - *Car browser* as the output.
 - The Tesla on the relay phone’s hotspot (5 GHz if possible) or on its Wi-Fi Direct network. *Use the car’s hotspot* doesn’t work: the car’s hotspot doesn’t pass the address to the phone.
+- *Maximize compatibility* (on some phones *Extend compatibility*) turned off in the relay phone’s hotspot settings: when it is on, the hotspot is slower and the picture stutters easily.
 - *Remain Connected in Drive* turned on in the Tesla’s Wi-Fi settings.
 
 ## Set it up {#setup}

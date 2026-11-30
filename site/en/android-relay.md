@@ -58,7 +58,7 @@ The iPhone and the head unit both join the relay phone’s hotspot. The app can�
 - **Copy to settings (recommended):** the app suggests a name (`OpenXPlay-A-…`) and a 16-character password. Tap *Copy name and open settings* and paste it as the hotspot name in Android’s hotspot settings; come back to the app, tap *Copy password and open settings* and paste it as the password. Choose the security and the band the app shows below, then save the settings and turn the hotspot on.
 - **Use my existing hotspot:** keep a hotspot you set up yourself, and enter its name and password in the app.
 
-Choose 5 GHz for the band, both for *Hotspot band* in the app and in Android’s hotspot settings: on 2.4 GHz the picture stutters easily. Switch back to 2.4 GHz only if the head unit can’t join a 5 GHz hotspot. Some phones open only a 2.4 GHz hotspot while connected to Wi-Fi; disconnect Wi-Fi first. Some turn Wi-Fi off when the hotspot is on, which Carlink can’t work with.
+Choose 5 GHz for the band, both for *Hotspot band* in the app and in Android’s hotspot settings: on 2.4 GHz the picture stutters easily. Switch back to 2.4 GHz only if the head unit can’t join a 5 GHz hotspot. If the hotspot settings have *Maximize compatibility* (on some phones *Extend compatibility*), turn it off too: it makes the hotspot slower. Some phones open only a 2.4 GHz hotspot while connected to Wi-Fi; disconnect Wi-Fi first. Some turn Wi-Fi off when the hotspot is on, which Carlink can’t work with.
 :::
 
 ::: details Use the car’s hotspot: everyone joins the head unit’s hotspot {#network-car-hotspot}
