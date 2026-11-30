@@ -2,8 +2,8 @@
 # SPDX-FileCopyrightText: 2026 OpenXPlay.org
 # SPDX-License-Identifier: CC-BY-4.0
 # Created by riko chen on 2026-11-19
-title: 'Сообщество: QQ, WeChat и Discord'
-description: Присоединяйтесь к сообществу OpenXPlay в QQ, WeChat или Discord, чтобы рассказать, как OpenXPlay работает с вашим головным устройством, сообщить о проблемах и помочь тестировать и развивать проект.
+title: 'Сообщество: QQ, WeChat, Discord и Telegram'
+description: Присоединяйтесь к сообществу OpenXPlay в QQ, WeChat, Discord или Telegram, чтобы рассказать, как OpenXPlay работает с вашим головным устройством, сообщить о проблемах и помочь тестировать и развивать проект.
 breadcrumb: Сообщество
 ---
 
@@ -18,6 +18,9 @@ breadcrumb: Сообщество
 | Группа QQ | 627265786 или отсканируйте QR-код ниже |
 | Группа WeChat | Отсканируйте QR-код ниже |
 | Discord | [discord.gg/j3cKd5Tax](https://discord.gg/j3cKd5Tax) |
+| Канал в Telegram | [@openxplay_official](https://t.me/openxplay_official) — наш единственный официальный канал в Telegram |
+
+`@openxplay` в Telegram зарегистрировал кто-то другой; автор не знает, кто его ведёт и зачем.
 
 <div class="oxp-community-qr">
   <figure class="oxp-figure">

@@ -11,7 +11,7 @@ import { rememberPage, writeGeneratedFiles } from './generate'
 import { seoHead } from './seo'
 import {
   BASE, DEFAULT_LOCALE, DISCORD_URL, GITHUB_ORG, LOCALES, SITE_HOST, SITE_NAME, SITE_ROOT,
-  PAGE_SLUGS, SUPPORT_EMAIL, pageRoute, type LocaleKey,
+  PAGE_SLUGS, SUPPORT_EMAIL, TELEGRAM_URL, pageRoute, type LocaleKey,
 } from './site'
 
 const SRC_DIR = fileURLToPath(new URL('..', import.meta.url))
@@ -444,6 +444,7 @@ export default defineConfig({
     socialLinks: [
       { icon: 'github', link: GITHUB_ORG, ariaLabel: 'OpenXPlay on GitHub' },
       { icon: 'discord', link: DISCORD_URL, ariaLabel: 'OpenXPlay on Discord' },
+      { icon: 'telegram', link: TELEGRAM_URL, ariaLabel: 'OpenXPlay on Telegram' },
     ],
   },
 
