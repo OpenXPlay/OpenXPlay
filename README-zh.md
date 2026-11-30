@@ -80,7 +80,7 @@ OpenXPlay 主要面向**无法在车机上安装第三方软件、但希望使�
 
 欢迎分享车机适配情况、交流使用体验、反馈问题，参与项目测试与开发。
 
-- **Discord：** <https://discord.gg/j3cKd5Tax>
+- **Discord：** <https://discord.gg/7RJbA8zsU>
 - **Telegram 频道：** [@openxplay_official](https://t.me/openxplay_official)，唯一的官方 Telegram 频道。Telegram 上的 `@openxplay` 是其他人注册的，作者不清楚它的来历。
 - **QQ 交流群：** 627265786
 - **微信群：** 扫描下方二维码

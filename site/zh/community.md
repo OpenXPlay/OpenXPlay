@@ -17,7 +17,7 @@ breadcrumb: 交流群
 | --- | --- |
 | QQ 交流群 | 627265786，或扫描下方二维码 |
 | 微信群 | 扫描下方二维码 |
-| Discord | [discord.gg/j3cKd5Tax](https://discord.gg/j3cKd5Tax) |
+| Discord | [discord.gg/7RJbA8zsU](https://discord.gg/7RJbA8zsU) |
 | Telegram 频道 | [@openxplay_official](https://t.me/openxplay_official)，唯一的官方 Telegram 频道 |
 
 Telegram 上的 `@openxplay` 是其他人注册的，作者不清楚它的来历。

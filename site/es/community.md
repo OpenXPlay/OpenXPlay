@@ -17,7 +17,7 @@ Cuenta cómo funciona OpenXPlay con tu unidad principal, comparte experiencias, 
 | --- | --- |
 | Grupo de QQ | 627265786, o escanea el código QR de abajo |
 | Grupo de WeChat | Escanea el código QR de abajo |
-| Discord | [discord.gg/j3cKd5Tax](https://discord.gg/j3cKd5Tax) |
+| Discord | [discord.gg/7RJbA8zsU](https://discord.gg/7RJbA8zsU) |
 | Canal de Telegram | [@openxplay_official](https://t.me/openxplay_official), nuestro único canal oficial de Telegram |
 
 `@openxplay` en Telegram lo registró otra persona; el autor no sabe quién lo administra ni por qué.

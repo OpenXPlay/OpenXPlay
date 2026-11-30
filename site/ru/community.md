@@ -17,7 +17,7 @@ breadcrumb: Сообщество
 | --- | --- |
 | Группа QQ | 627265786 или отсканируйте QR-код ниже |
 | Группа WeChat | Отсканируйте QR-код ниже |
-| Discord | [discord.gg/j3cKd5Tax](https://discord.gg/j3cKd5Tax) |
+| Discord | [discord.gg/7RJbA8zsU](https://discord.gg/7RJbA8zsU) |
 | Канал в Telegram | [@openxplay_official](https://t.me/openxplay_official) — наш единственный официальный канал в Telegram |
 
 `@openxplay` в Telegram зарегистрировал кто-то другой; автор не знает, кто его ведёт и зачем.
