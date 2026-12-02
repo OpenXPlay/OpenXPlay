@@ -82,12 +82,12 @@ OpenXPlay 主要面向**无法在车机上安装第三方软件、但希望使�
 
 - **Discord：** <https://discord.gg/7RJbA8zsU>
 - **Telegram 频道：** [@openxplay_official](https://t.me/openxplay_official)，唯一的官方 Telegram 频道。Telegram 上的 `@openxplay` 是其他人注册的，作者不清楚它的来历。
-- **QQ 交流群：** 627265786
+- **QQ 交流群：** 1095235109
 - **微信群：** 扫描下方二维码
 
 <table>
-  <tr><th width="270">QQ 交流群 · 627265786</th><th width="270">微信群</th></tr>
-  <tr><td valign="top"><img src="Group/QQ_Group_5.webp" alt="OpenXPlay QQ 交流群 627265786 的入群二维码" width="270"></td><td valign="top"><img src="Group/Wechat_Group.webp" alt="OpenXPlay 微信交流群的入群二维码" width="270"></td></tr>
+  <tr><th width="270">QQ 交流群 · 1095235109</th><th width="270">微信群</th></tr>
+  <tr><td valign="top"><img src="Group/QQ_Group_5.webp" alt="OpenXPlay QQ 交流群 1095235109 的入群二维码" width="270"></td><td valign="top"><img src="Group/Wechat_Group.webp" alt="OpenXPlay 微信交流群的入群二维码" width="270"></td></tr>
 </table>
 
 反馈兼容性问题时，请尽量提供车机型号、系统版本、所选方案及问题现象，方便交流与定位。

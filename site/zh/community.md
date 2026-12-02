@@ -15,7 +15,7 @@ breadcrumb: 交流群
 
 | 渠道 | 加入方式 |
 | --- | --- |
-| QQ 交流群 | 627265786，或扫描下方二维码 |
+| QQ 交流群 | 1095235109，或扫描下方二维码 |
 | 微信群 | 扫描下方二维码 |
 | Discord | [discord.gg/7RJbA8zsU](https://discord.gg/7RJbA8zsU) |
 | Telegram 频道 | [@openxplay_official](https://t.me/openxplay_official)，唯一的官方 Telegram 频道 |
@@ -24,8 +24,8 @@ Telegram 上的 `@openxplay` 是其他人注册的，作者不清楚它的来历
 
 <div class="oxp-community-qr">
   <figure class="oxp-figure">
-    <figcaption>QQ 交流群 · 627265786</figcaption>
-    <img src="../../Group/QQ_Group_5.webp" width="720" height="1280" loading="lazy" decoding="async" alt="OpenXPlay QQ 交流群 627265786 的入群二维码">
+    <figcaption>QQ 交流群 · 1095235109</figcaption>
+    <img src="../../Group/QQ_Group_5.webp" width="718" height="1280" loading="lazy" decoding="async" alt="OpenXPlay QQ 交流群 1095235109 的入群二维码">
   </figure>
   <figure class="oxp-figure is-wechat">
     <figcaption>微信群</figcaption>

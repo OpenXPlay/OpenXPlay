@@ -15,7 +15,7 @@ Cuenta cómo funciona OpenXPlay con tu unidad principal, comparte experiencias, 
 
 | Canal | Cómo unirte |
 | --- | --- |
-| Grupo de QQ | 627265786, o escanea el código QR de abajo |
+| Grupo de QQ | 1095235109, o escanea el código QR de abajo |
 | Grupo de WeChat | Escanea el código QR de abajo |
 | Discord | [discord.gg/7RJbA8zsU](https://discord.gg/7RJbA8zsU) |
 | Canal de Telegram | [@openxplay_official](https://t.me/openxplay_official), nuestro único canal oficial de Telegram |
@@ -24,8 +24,8 @@ Cuenta cómo funciona OpenXPlay con tu unidad principal, comparte experiencias, 
 
 <div class="oxp-community-qr">
   <figure class="oxp-figure">
-    <figcaption>Grupo de QQ · 627265786</figcaption>
-    <img src="../../Group/QQ_Group_5.webp" width="720" height="1280" loading="lazy" decoding="async" alt="Código QR para unirse al grupo de QQ de OpenXPlay, 627265786">
+    <figcaption>Grupo de QQ · 1095235109</figcaption>
+    <img src="../../Group/QQ_Group_5.webp" width="718" height="1280" loading="lazy" decoding="async" alt="Código QR para unirse al grupo de QQ de OpenXPlay, 1095235109">
   </figure>
   <figure class="oxp-figure is-wechat">
     <figcaption>Grupo de WeChat</figcaption>
