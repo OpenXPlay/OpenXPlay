@@ -12,7 +12,7 @@ The UFI003 has its own guided installer; use that instead. The Phicomm N1 has it
 
 ## How to assess
 
-1. **Ask first what you can learn without logging in:** device model, chip (SoC), Wi-Fi and Bluetooth chips if known, operating system and version, and whether it boots from eMMC, SD card or USB. Also ask which route they want: the iPhone wireless (the default) or on a USB cable, and the car's browser or its Carlink app; the requirements below depend on it. A device that clearly fails a requirement for every route (a 32-bit board, OpenWrt) needs no probing.
+1. **Ask first what you can learn without logging in:** device model, chip (SoC), Wi-Fi and Bluetooth chips if known, operating system and version, and whether it boots from eMMC, SD card or USB. Also ask which route they want: the iPhone wireless (the default) or on a USB cable, and the car's browser or its CarLink app; the requirements below depend on it. A device that clearly fails a requirement for every route (a 32-bit board, OpenWrt) needs no probing.
 2. **Probe, with permission.** Logging in to the device is level 0 but needs the user's yes first (SSH host, user name; they type the password). Run only the read-only commands below, a few at a time, and explain what each result means. `sudo` commands: let the user type the password at the prompt.
 3. **Give a verdict** in the user's language, using the table at the end: *ready*, *ready with limits*, *needs work* (with exactly what is missing and whether it can be added), or *not possible*. Then, if ready, follow the site page's install steps with the safety rules (installing packages is level 2; writing an image to eMMC is level 3).
 
@@ -47,18 +47,18 @@ Wired (USB) CarPlay, new in 0.1.6: Bluetooth is not needed for the iPhone.
 | A USB-A host port | The iPhone plugs into the relay with a USB-A to Lightning or USB-A to USB-C cable | `ls /dev/bus/usb` |
 | Kernel TUN/TAP | The relay carries the iPhone's USB network on a TAP interface (`oxpusb0`) | `ls -l /dev/net/tun` |
 
-Carlink: a second Wi-Fi radio and Bluetooth LE; see the limits below.
+MyLink: a second Wi-Fi radio and Bluetooth LE; see the limits below.
 
 ## Limits, not blockers
 
 | Fact | Consequence |
 | --- | --- |
-| Wi-Fi is 2.4 GHz only | Works (the UFI003 runs CarPlay this way); suggest 30 fps on the head-unit page. Carlink cars with 5 GHz Carlink Wi-Fi cannot be joined. |
+| Wi-Fi is 2.4 GHz only | Works (the UFI003 runs CarPlay this way); suggest 30 fps on the head-unit page. MyLink cars with 5 GHz MyLink Wi-Fi cannot be joined. |
 | 5 GHz present | Automatic band uses 5 GHz when a channel can host an access point: tried 36, 40, 44, 48, then 149 to 165; a channel must not be *disabled*, *no IR* or *radar* for that (`sudo iw reg get`, `sudo iw phy <phy> info`). Joining a 5 GHz network only needs the channel not to be disabled. |
-| One radio | Browser route only: the relay offers Carlink only with a second Wi-Fi adapter (another phy) that can be a 5 GHz station. Count the phys in `iw list`. |
-| No Wi-Fi Direct (P2P client) | Optional; only some Carlink cars use it. |
-| Bluetooth LE missing but BR/EDR present | Wireless CarPlay works; Carlink needs LE too. |
-| No Bluetooth Classic (LE only, or no Bluetooth) | No wireless CarPlay; only wired CarPlay over a USB-A host port remains. With no Bluetooth at all, no Carlink either. |
+| One radio | Browser route only: the relay offers MyLink only with a second Wi-Fi adapter (another phy) that can be a 5 GHz station. Count the phys in `iw list`. |
+| No Wi-Fi Direct (P2P client) | Optional; only some MyLink cars use it. |
+| Bluetooth LE missing but BR/EDR present | Wireless CarPlay works; MyLink needs LE too. |
+| No Bluetooth Classic (LE only, or no Bluetooth) | No wireless CarPlay; only wired CarPlay over a USB-A host port remains. With no Bluetooth at all, no MyLink either. |
 | Ports already used (6975 admin, 8443 head-unit page, 7000 AirPlay, 5353 mDNS) | `ss -ltnup \| grep -E ':(6975\|8443\|7000\|5353)\b'`. |
 | Wi-Fi interface not called `wlan0`, or several Bluetooth adapters | Write `/etc/openxplay/host.json` (`wifiInterface`, `bluetoothAdapter`); see the site page. |
 | Debian 11, 12 or 13 | Supported. Ubuntu and other distributions with systemd, NetworkManager and BlueZ may work; the Debian package needs `dpkg`/`apt`, otherwise use the tarball and install the dependencies yourself. |
@@ -77,7 +77,7 @@ Carlink: a second Wi-Fi radio and Bluetooth LE; see the limits below.
 | Device | Status |
 | --- | --- |
 | UFI003 (MSM8916 dongle) | Guided install with OpenXPlay Flasher; 2.4 GHz only. Follow `https://openxplay.org/agents/ufi003-install.md`. |
-| Phicomm N1 (Amlogic S905D, BCM43455, 5 GHz) | The user installs ophub Armbian (Debian 13), then OpenXPlay's N1 device package (pre-release, `OpenXPlay/OpenXPlay-Hardware` tag `phicomm-n1-device-v…`) and the relay package by hand, as the N1 guide describes. The device package gives each N1 its own Wi-Fi and Bluetooth addresses, fixes the Ethernet PHY and enables 5 GHz channels 36 to 48 under the CN country code. One built-in radio: browser only, unless a USB Wi-Fi adapter is added for Carlink. Writing Armbian to eMMC is level 3. |
+| Phicomm N1 (Amlogic S905D, BCM43455, 5 GHz) | The user installs ophub Armbian (Debian 13), then OpenXPlay's N1 device package (pre-release, `OpenXPlay/OpenXPlay-Hardware` tag `phicomm-n1-device-v…`) and the relay package by hand, as the N1 guide describes. The device package gives each N1 its own Wi-Fi and Bluetooth addresses, fixes the Ethernet PHY and enables 5 GHz channels 36 to 48 under the CN country code. One built-in radio: browser only, unless a USB Wi-Fi adapter is added for MyLink. Writing Armbian to eMMC is level 3. |
 | Raspberry Pi 5 with Debian 13 | The developers' reference board; meets the requirements. No device package, so there is no `host.json`; defaults usually fit. |
 | Other MSM8916 dongles | Unlisted: not every MSM8916 dongle is a UFI003, and the Flasher refuses unknown models. Treat as a generic device; flashing a base system onto one is outside this skill. |
 

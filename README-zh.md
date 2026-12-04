@@ -4,7 +4,7 @@
 
 **车机装不了软件，也有 CarPlay 的解法。**
 
-OpenXPlay 主要面向**无法在车机上安装第三方软件、但希望使用 CarPlay 的车主**。利用车机已有的浏览器、Carlink 等入口，让 CarPlay 显示在原有车机屏幕上。
+OpenXPlay 主要面向**无法在车机上安装第三方软件、但希望使用 CarPlay 的车主**。CarPlay 可以通过车机浏览器显示在原有屏幕上。部分车机还可以通过 MyLink 或 MyLife 使用已有的互联功能。
 
 你可以把它理解为一套可自由组合的 CarPlay 接入方案：涵盖部分市售 CarPlay 盒子的能力，同时提供更多连接与显示路径，根据车机条件和手头设备选择适合自己的组合。
 
@@ -43,7 +43,7 @@ OpenXPlay 主要面向**无法在车机上安装第三方软件、但希望使�
   将接收与连接能力交给 iPhone App 或中继，利用车机已有入口显示 CarPlay，无需为了安装接收端应用而修改车机系统。
 
 - **根据现有条件组合方案**  
-  整合 Android、Linux 和 iOS 端实现，围绕 USB、蓝牙、Wi-Fi 连接及浏览器、Carlink 等显示方式，提供不同的设备组合与接入路径。
+  整合 Android、Linux 和 iOS 端实现，围绕 USB、蓝牙、Wi-Fi 连接及浏览器、MyLink 等显示方式，提供不同的设备组合与接入路径。
 
 ## 让 AI 助手带你安装
 
@@ -64,7 +64,7 @@ OpenXPlay 主要面向**无法在车机上安装第三方软件、但希望使�
 | 项目 | 主要使用方式 |
 | --- | --- |
 | **DiPlay** | 在兼容的 Android 车机上安装应用，由车机直接接收并显示 CarPlay |
-| **OpenXPlay** | 由 iPhone App 或中继承接相关能力，借助车机已有的浏览器、Carlink 等入口显示 CarPlay |
+| **OpenXPlay** | 由 iPhone App 或中继承接相关能力，通过车机浏览器、MyLink 或 MyLife 显示 CarPlay |
 
 两者的侧重点不同。OpenXPlay 希望为无法安装应用的车机提供更多选择，让车主能够利用现有设备找到合适的接入方式。
 
@@ -73,7 +73,7 @@ OpenXPlay 主要面向**无法在车机上安装第三方软件、但希望使�
 | 仓库 | 作用 |
 | --- | --- |
 | [OpenXPlay-Relay](https://github.com/OpenXPlay/OpenXPlay-Relay) | OpenXPlay Relay：Android 应用和 Linux 中继 |
-| [OpenXPlay-Stream](https://github.com/OpenXPlay/OpenXPlay-Stream) | 输出到车机接收端：浏览器、Carlink 和投屏 |
+| [OpenXPlay-Stream](https://github.com/OpenXPlay/OpenXPlay-Stream) | 输出到车机接收端：浏览器、MyLink 和投屏 |
 | [OpenXPlay-Hardware](https://github.com/OpenXPlay/OpenXPlay-Hardware) | 中继设备的支持文件 |
 
 ## 加入交流群
@@ -105,3 +105,5 @@ OpenXPlay 主要面向**无法在车机上安装第三方软件、但希望使�
 向任何 OpenXPlay 仓库贡献，都须遵循 [OpenXPlay 贡献者许可协议](./CLA.md)（协议文本为英文）。在任意一个仓库的 pull request 里按提示回复一次即可，之后所有仓库的 CLA 检查都会通过。
 
 CarPlay 为 Apple Inc. 的商标。本项目为独立项目，与 Apple 及相关车机、盒子厂商不存在隶属、认可或认证关系。
+
+MyLink 和 MyLife 是 OpenXPlay 自己的连接方式，只有一部分功能恰好能和部分车机自带的 CarLink、CarLife 互联功能配合使用，属于部分兼容，并非完整支持，效果也远不如安卓手机上的原生支持。OpenXPlay 是独立项目，与这些功能的厂商和组织没有任何关联，也未获得其认可或认证。CarLink、CarLife 等名称归各自权利人所有。

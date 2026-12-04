@@ -4,7 +4,7 @@
 
 **CarPlay for head units that can't install apps.**
 
-OpenXPlay is for drivers who want CarPlay but cannot install third-party apps on their Android head unit. CarPlay shows on the original screen through entry points the head unit already has, such as its browser or a Carlink app.
+OpenXPlay is for drivers who want CarPlay but cannot install third-party apps on their Android head unit. CarPlay shows on the original screen through entry points the head unit already has, such as its browser or built-in connectivity via MyLink and MyLife.
 
 Think of it as a set of CarPlay building blocks that you combine freely. It covers what some commercial CarPlay boxes do and adds more ways to connect and display, so you can pick the combination that fits your head unit and the devices you have. **Combined, the technologies in this project make up to 28 solutions.**
 
@@ -36,7 +36,7 @@ We want more drivers to have CarPlay, and to need fewer resources to get it. Wit
 ## Highlights
 
 - **No app on the head unit.** The iPhone app or a relay does the receiving and connecting, and CarPlay appears through entry points the head unit already has. The head unit's system is never modified.
-- **Built from what you already have.** Android, Linux and iOS implementations, USB, Bluetooth and Wi-Fi connections, and browser or Carlink display paths combine into different device setups.
+- **Built from what you already have.** Android, Linux and iOS implementations, USB, Bluetooth and Wi-Fi connections, and browser or MyLink display paths combine into different device setups.
 
 ## Set up with an AI assistant
 
@@ -57,7 +57,7 @@ Then start a new conversation and say “Help me set up OpenXPlay”. Other assi
 | Project | How it is used |
 | --- | --- |
 | **DiPlay** | Install the app on a compatible Android head unit, which receives and shows CarPlay itself |
-| **OpenXPlay** | The iPhone app or a relay does the work, and CarPlay appears through the head unit's existing browser, Carlink app or similar entry points |
+| **OpenXPlay** | The iPhone app or a relay does the work, and CarPlay appears through the head unit’s browser or built-in connectivity via MyLink and MyLife |
 
 The two have different focuses. OpenXPlay gives head units that can't install apps more options, so drivers can find a way in with the devices they already have.
 
@@ -66,7 +66,7 @@ The two have different focuses. OpenXPlay gives head units that can't install ap
 | Repository | Role |
 | --- | --- |
 | [OpenXPlay-Relay](https://github.com/OpenXPlay/OpenXPlay-Relay) | OpenXPlay Relay: the Android app and the Linux relay |
-| [OpenXPlay-Stream](https://github.com/OpenXPlay/OpenXPlay-Stream) | Outputs to head-unit receivers: browser, Carlink and screen casting |
+| [OpenXPlay-Stream](https://github.com/OpenXPlay/OpenXPlay-Stream) | Outputs to head-unit receivers: browser, MyLink and screen casting |
 | [OpenXPlay-Hardware](https://github.com/OpenXPlay/OpenXPlay-Hardware) | Support files for relay devices |
 
 ## Community
@@ -98,3 +98,5 @@ Third-party code, dependencies and assets keep their own licenses. See the licen
 Contributions to every OpenXPlay repository are accepted under the [OpenXPlay Contributor License Agreement](./CLA.md). Accept it once by replying on a pull request to any of them; the CLA check then passes in all of them.
 
 CarPlay is a trademark of Apple Inc. OpenXPlay is an independent project and is not affiliated with, endorsed or certified by Apple or by any head-unit or box maker.
+
+MyLink and MyLife are OpenXPlay’s own connection methods. Some features happen to work with the built-in CarLink and CarLife connectivity features on certain head units. Compatibility is partial, and the experience falls well short of native support on Android phones. OpenXPlay is an independent project and has no affiliation with the companies or organizations behind these features. It has received no endorsement or certification from them. CarLink, CarLife, and related names belong to their respective owners.
