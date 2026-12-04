@@ -6,7 +6,7 @@ Created by riko chen on 2026-10-17
 
 # OpenXPlay website
 
-The source of the OpenXPlay website, built with [VitePress](https://vitepress.dev/). Simplified Chinese is under `zh/`, English under `en/`, Russian under `ru/` and Latin American Spanish under `es/`, with the same file names. A page not yet translated into a language simply has no version in it. The root URLs (`/` and `/<page>`) redirect to the default language, `DEFAULT_LOCALE` in `.vitepress/site.ts`; changing it changes nothing else. The How it works pages show the diagrams in `../assets/` and the Community pages the QR codes in `../Group/`, the same files the repository README uses. The workflow `../.github/workflows/pages.yml` builds this directory and deploys it to GitHub Pages whenever any of them changes on `main`.
+The source of the OpenXPlay website, built with [VitePress](https://vitepress.dev/). Simplified Chinese is under `zh/`, English under `en/`, Russian under `ru/` and Latin American Spanish under `es/`, with the same file names. A page not yet translated into a language simply has no version in it. The root URLs (`/` and `/<page>`) redirect to the default language, `DEFAULT_LOCALE` in `.vitepress/site.ts`; changing it changes nothing else. The How it works pages show the diagrams in `../assets/`. The workflow `../.github/workflows/pages.yml` builds this directory and deploys it to GitHub Pages whenever any of them changes on `main`.
 
 ## Run it locally
 

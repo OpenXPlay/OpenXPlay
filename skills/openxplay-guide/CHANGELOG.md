@@ -8,6 +8,10 @@ Created by riko chen on 2026-10-29
 
 Every change to this skill raises `metadata.version` in `SKILL.md` and adds an entry here; the website build refuses a changed skill without both. MAJOR: older copies would give wrong or unsafe guidance (also raise `minimum-version`). MINOR: a new route, device or step. PATCH: wording and links.
 
+## 0.8.11 (2026-12-04)
+
+- Replace group invitations with the app and relay support instructions.
+
 ## 0.8.9 (2026-12-02)
 
 - Community links now use QQ group number 1095235109.
