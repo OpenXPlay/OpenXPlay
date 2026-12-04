@@ -10,7 +10,7 @@ import { carNames, carsPlugin } from './cars'
 import { rememberPage, writeGeneratedFiles } from './generate'
 import { seoHead } from './seo'
 import {
-  BASE, DEFAULT_LOCALE, DISCORD_URL, GITHUB_ORG, LOCALES, SITE_HOST, SITE_NAME, SITE_ROOT,
+  BASE, DEFAULT_LOCALE, GITHUB_ORG, LOCALES, SITE_HOST, SITE_NAME, SITE_ROOT,
   PAGE_SLUGS, SUPPORT_EMAIL, TELEGRAM_URL, pageRoute, type LocaleKey,
 } from './site'
 
@@ -442,7 +442,6 @@ export default defineConfig({
     externalLinkIcon: true,
     socialLinks: [
       { icon: 'github', link: GITHUB_ORG, ariaLabel: 'OpenXPlay on GitHub' },
-      { icon: 'discord', link: DISCORD_URL, ariaLabel: 'OpenXPlay on Discord' },
       { icon: 'telegram', link: TELEGRAM_URL, ariaLabel: 'OpenXPlay on Telegram' },
     ],
   },

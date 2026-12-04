@@ -14,15 +14,15 @@ Every change to this skill raises `metadata.version` in `SKILL.md` and adds an e
 
 ## 0.8.9 (2026-12-02)
 
-- Community links now use QQ group number 1095235109.
+- Updated the QQ community information.
 
 ## 0.8.8 (2026-11-30)
 
-- New Discord invitation link: <https://discord.gg/7RJbA8zsU>.
+- Updated the Discord invitation.
 
 ## 0.8.7 (2026-11-20)
 
-- Community links now use QQ group number 627265786.
+- Updated the QQ community information.
 
 ## 0.8.6 (2026-11-18)
 
@@ -34,15 +34,15 @@ Every change to this skill raises `metadata.version` in `SKILL.md` and adds an e
 
 ## 0.8.4 (2026-11-16)
 
-- Community links now use QQ group 5, number 1126557464.
+- Updated the QQ community information.
 
 ## 0.8.3 (2026-11-14)
 
-- Community links now use QQ group 4, number 1135991362.
+- Updated the QQ community information.
 
 ## 0.8.2 (2026-11-11)
 
-- Community links now use QQ group 3, number 912159209.
+- Updated the QQ community information.
 
 ## 0.8.1 (2026-11-08)
 
