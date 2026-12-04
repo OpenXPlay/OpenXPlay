@@ -88,6 +88,6 @@ OpenXPlay 通过本地连接工作：视频、音频和触控经蓝牙、Wi-Fi �
 
 更多问题见[常见问题](/zh/faq)；遇到连接、画面或声音的问题，请看[故障排查](/zh/troubleshooting)。
 
-## 加入交流群 {#join}
+## 反馈问题 {#join}
 
-分享车机适配情况、反馈问题，或参与测试与开发：QQ 交流群 **1095235109**，另有微信群、[Discord](https://discord.gg/7RJbA8zsU) 和 Telegram 频道 [@openxplay_official](https://t.me/openxplay_official)。入群二维码见[交流群](/zh/community)。
+车友群二维码已下架。有问题可以在 App 首页右上角点「反馈问题」，或使用「AI答疑」。

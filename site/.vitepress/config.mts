@@ -93,7 +93,7 @@ const english: DefaultTheme.Config = {
       text: 'Project',
       items: [
         { text: 'Changelog', link: '/en/changelog' },
-        { text: 'Community', link: '/en/community' },
+        { text: 'Get help', link: '/en/community' },
         { text: 'Developers', link: '/en/developers' },
         { text: 'Licensing', link: '/en/licensing' },
         { text: 'Privacy', link: '/en/privacy' },
@@ -128,7 +128,6 @@ const chinese: DefaultTheme.Config = {
     { text: '开始使用', link: '/zh/quick-start', activeMatch: `^/zh/(${GUIDE_PAGES})$` },
     { text: '工作原理', link: '/zh/how-it-works' },
     { text: '常见问题', link: '/zh/faq', activeMatch: `^/zh/(${HELP_PAGES})$` },
-    { text: '加入群聊', link: 'https://openxplay.com/join' },
   ],
   sidebar: [
     {
@@ -175,7 +174,7 @@ const chinese: DefaultTheme.Config = {
       text: '项目',
       items: [
         { text: '更新日志', link: '/zh/changelog' },
-        { text: '交流群', link: '/zh/community' },
+        { text: '反馈问题', link: '/zh/community' },
         { text: '开发者', link: '/zh/developers' },
         { text: '许可证', link: '/zh/licensing' },
         { text: '隐私', link: '/zh/privacy' },
@@ -256,7 +255,7 @@ const russian: DefaultTheme.Config = {
       text: 'Проект',
       items: [
         { text: 'История изменений', link: '/ru/changelog' },
-        { text: 'Сообщество', link: '/ru/community' },
+        { text: 'Помощь', link: '/ru/community' },
         { text: 'Разработчикам', link: '/ru/developers' },
         { text: 'Лицензии', link: '/ru/licensing' },
         { text: 'Конфиденциальность', link: '/ru/privacy' },
@@ -337,7 +336,7 @@ const spanish: DefaultTheme.Config = {
       text: 'Proyecto',
       items: [
         { text: 'Historial de cambios', link: '/es/changelog' },
-        { text: 'Comunidad', link: '/es/community' },
+        { text: 'Obtener ayuda', link: '/es/community' },
         { text: 'Desarrolladores', link: '/es/developers' },
         { text: 'Licencias', link: '/es/licensing' },
         { text: 'Privacidad', link: '/es/privacy' },

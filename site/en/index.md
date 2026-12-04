@@ -88,6 +88,6 @@ OpenXPlay works over local connections: video, audio and touch travel between th
 
 More answers are in the [FAQ](/en/faq); for problems with the connection, the picture or the sound, see [Troubleshooting](/en/troubleshooting).
 
-## Join the community {#join}
+## Get help {#join}
 
-Share how OpenXPlay works with your head unit, report problems, or help test and develop the project: [Discord](https://discord.gg/7RJbA8zsU), the Telegram channel [@openxplay_official](https://t.me/openxplay_official), QQ group **1095235109** and a WeChat group. The QR codes are on the [Community](/en/community) page.
+Owner-group QR codes have been removed. In the app, tap **Report a problem** in the top-right corner of Home or use **AI Help**.

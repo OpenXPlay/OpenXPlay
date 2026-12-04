@@ -137,23 +137,13 @@ Route notes:
 
 - Success looks like: the app says *CarPlay is live* (or the admin page shows the session), CarPlay shows on the head unit, touches work and sound plays. By default the sound comes over the iPhone's own Bluetooth link with the car (*CarPlay audio over the car's Bluetooth (experimental)*, on): the iPhone stays paired with the car and the car's audio source is Bluetooth. To play it through the head unit's page or Carlink app instead, they turn that option off and reconnect.
 - Suggest bookmarking the page, choosing the car in the app's settings, and [Trusted HTTPS](https://openxplay.org/trusted-https) to remove the certificate warning. Point to [Everyday use](https://openxplay.org/daily-use) for later drives.
-- If it does not work: go through [Troubleshooting](https://openxplay.org/troubleshooting) with them by symptom: the identity, whether all three devices are on the same network, iPhone pairing, and Low Data Mode off on the iPhone for the relay's Wi-Fi. If still stuck, they can export logs in the app (Settings → Logs) and ask in the [community groups](#community).
+- If it does not work: go through [Troubleshooting](https://openxplay.org/troubleshooting) with them by symptom: the identity, whether all three devices are on the same network, iPhone pairing, and Low Data Mode off on the iPhone for the relay's Wi-Fi. If still stuck, they can export logs in the app (Settings → Logs) and follow the [support instructions](#get-help).
 
-## Community
+## Get help
 
-The community groups are where drivers report problems, share how their head unit behaves, and get help from the developers and other users.
+In the iPhone app, open Home and tap **Report a problem**, or use **AI Help**. For the relay, check [Troubleshooting](https://openxplay.org/troubleshooting) and use the relevant repository’s issue tracker when the problem persists.
 
-| Channel | How to join |
-| --- | --- |
-| QQ group | Number `1095235109`, or the QR code on the community page |
-| WeChat group | The QR code on the community page. It expires and is refreshed; if it has expired, join QQ or Discord and ask there for an invitation. |
-| Discord | <https://discord.gg/7RJbA8zsU> |
-
-The community page is `https://openxplay.org/zh/community` (Chinese) or `https://openxplay.org/community` (English); when you can read it, its details win over this table.
-
-**Mention it whenever the user hits a problem:** an error or a failed check, a step that does not behave as described, a head unit, phone or device OpenXPlay does not support yet, or a question this skill, the site and the release notes cannot answer. Keep helping with the problem itself, and add one or two lines: they can join the community group to ask, with the channels and the page link. Say it the first time a problem comes up and again if they are still stuck, not in every message.
-
-**Help them ask well.** Suggest they include the head unit model and its system version, the route (relay and display), the app or relay version, what happened (the exact message or a screenshot), and the report from `openxplay.org/check`. Logs are theirs to share: they export them in the app (Settings → Logs) and decide what to post. Remind them never to post their CarPlay identity files or passwords in a group. Asking is their action; under the safety rules you never post anything to the community for them.
+Include the head unit model and its system version, the route, the app or relay version, what happened, and the report from \`openxplay.org/check\`. The user decides which logs to share. Exclude CarPlay identity files and passwords.
 
 ## Sources
 
