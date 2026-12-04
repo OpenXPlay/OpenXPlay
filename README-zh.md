@@ -104,8 +104,6 @@ OpenXPlay 主要面向**无法在车机上安装第三方软件、但希望使�
 
 向任何 OpenXPlay 仓库贡献，都须遵循 [OpenXPlay 贡献者许可协议](./CLA.md)（协议文本为英文）。在任意一个仓库的 pull request 里按提示回复一次即可，之后所有仓库的 CLA 检查都会通过。
 
-CarPlay 为 Apple Inc. 的商标。本项目为独立项目，与 Apple 及相关车机、盒子厂商不存在隶属、认可或认证关系。
-
 MyLink 和 MyLife 是 OpenXPlay 自己的连接方式，只有一部分功能恰好能和部分车机自带的 CarLink、CarLife 互联功能配合使用，属于部分兼容，并非完整支持，效果也远不如安卓手机上的原生支持。OpenXPlay 是独立项目，与这些功能的厂商和组织没有任何关联，也未获得其认可或认证。CarLink、CarLife 等名称归各自权利人所有。
 
 商标声明：Apple、iPhone、CarPlay、AirPlay、Siri、TestFlight、Apple Music、Bonjour、Mac、Safari 和 Xcode 是 Apple Inc. 在美国及其他国家和地区注册的商标。App Store 是 Apple Inc. 的注册服务商标。iOS 是 Cisco 的商标或注册商标。Android 和 Google 是 Google LLC 的商标。CarLink、CarLife、特斯拉（Tesla）、DLNA、Bluetooth、Wi-Fi、微信、微信支付、Telegram、网易云音乐、高德地图、蔚来、零跑、本田、荣威、小鹏、名爵、长城汽车、吉利、马自达、极氪，以及文中提到的其他汽车品牌、车型名称、App 名称和第三方标识，均为其各自权利人的商标或注册商标。OpenXPlay 是独立项目，与上述公司和组织没有任何关联，也未获得其认可、赞助或认证；文中提及这些名称仅用于说明兼容性。
