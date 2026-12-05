@@ -69,12 +69,6 @@ The two have different focuses. OpenXPlay gives head units that can't install ap
 | [OpenXPlay-Stream](https://github.com/OpenXPlay/OpenXPlay-Stream) | Outputs to head-unit receivers: browser, MyLink and screen casting |
 | [OpenXPlay-Hardware](https://github.com/OpenXPlay/OpenXPlay-Hardware) | Support files for relay devices |
 
-## Get help
-
-In the app, tap **Report a problem** in the top-right corner of Home or use **AI Help**.
-
-- **Telegram channel:** [@openxplay_official](https://t.me/openxplay_official), our only official Telegram channel. `@openxplay` on Telegram was registered by someone else; the author does not know who runs it or why.
-
 ## Credits and licenses
 
 **This project did not reverse-engineer commercial CarPlay boxes.**
