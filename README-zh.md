@@ -76,12 +76,6 @@ OpenXPlay 主要面向**无法在车机上安装第三方软件、但希望使�
 | [OpenXPlay-Stream](https://github.com/OpenXPlay/OpenXPlay-Stream) | 输出到车机接收端：浏览器、MyLink 和投屏 |
 | [OpenXPlay-Hardware](https://github.com/OpenXPlay/OpenXPlay-Hardware) | 中继设备的支持文件 |
 
-## 反馈问题
-
-有问题可以在 App 首页右上角点「反馈问题」，或使用「AI答疑」。
-
-- **Telegram 频道：** [@openxplay_official](https://t.me/openxplay_official)，唯一的官方 Telegram 频道。Telegram 上的 `@openxplay` 是其他人注册的，作者不清楚它的来历。
-
 ## 技术来源与许可证
 
 **本项目未对市售 CarPlay 盒子进行逆向工程。**
