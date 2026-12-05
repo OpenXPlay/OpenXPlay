@@ -1,0 +1,145 @@
+{
+  "schema": "org.openxplay.flasher-catalog/1",
+  "channel": "beta",
+  "sequence": 6,
+  "generated": "2026-11-01T13:09:46Z",
+  "devices": {
+    "phicomm-n1": {
+      "recommended": {
+        "device": "0.1.1~beta.1",
+        "relay": "0.1.6"
+      },
+      "layers": [
+        {
+          "layer": "device",
+          "version": "0.1.1~beta.1",
+          "source": "https://github.com/OpenXPlay/OpenXPlay-Hardware/releases/tag/phicomm-n1-device-v0.1.1-beta.1",
+          "artifacts": [
+            {
+              "role": "bundle",
+              "name": "openxplay-phicomm-n1-device-0.1.1-beta.1.tar.gz",
+              "size": 2443512,
+              "sha256": "842932c16017b2c51d2745d1b5f73f2d8c002a54e195d9f8df83d5fc83590b56",
+              "urls": [
+                "https://github.com/OpenXPlay/OpenXPlay-Hardware/releases/download/phicomm-n1-device-v0.1.1-beta.1/openxplay-phicomm-n1-device-0.1.1-beta.1.tar.gz"
+              ]
+            }
+          ]
+        },
+        {
+          "layer": "relay",
+          "version": "0.1.6",
+          "source": "https://github.com/OpenXPlay/OpenXPlay-Relay/releases/tag/linux-v0.1.6",
+          "artifacts": [
+            {
+              "role": "deb",
+              "name": "openxplay-relay_0.1.6_arm64.deb",
+              "size": 3281444,
+              "sha256": "65c3e972254fe445e2c8c1666db7c4db30d5893b5f994f1602bd843fa86c1659",
+              "urls": [
+                "https://github.com/OpenXPlay/OpenXPlay-Relay/releases/download/linux-v0.1.6/openxplay-relay_0.1.6_arm64.deb"
+              ]
+            },
+            {
+              "role": "manifest",
+              "name": "openxplay-relay_0.1.6_arm64.manifest.json",
+              "size": 952,
+              "sha256": "d98ebc7d5cc3d048e4d85a06721da4939e4f4c08db741507cad4bc78d135175b",
+              "urls": [
+                "https://github.com/OpenXPlay/OpenXPlay-Relay/releases/download/linux-v0.1.6/openxplay-relay_0.1.6_arm64.manifest.json"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "ufi003": {
+      "recommended": {
+        "base": "openstick-v1",
+        "device": "0.2.1",
+        "relay": "0.1.6"
+      },
+      "layers": [
+        {
+          "layer": "base",
+          "version": "openstick-v1",
+          "source": "https://github.com/OpenStick/OpenStick/releases/tag/v1",
+          "notes": {
+            "en": "OpenStick v1 base files.",
+            "zh-CN": "OpenStick v1 基础文件。"
+          },
+          "artifacts": [
+            {
+              "role": "base-generic",
+              "name": "base-generic.zip",
+              "size": 6323148,
+              "sha256": "b609b91c94b07d7cde4141a578df5c1440fbe75140f0c645c7124356774e2418",
+              "urls": [
+                "https://github.com/OpenStick/OpenStick/releases/download/v1/base-generic.zip"
+              ]
+            },
+            {
+              "role": "rootfs-zip",
+              "name": "debian.zip",
+              "size": 376560506,
+              "sha256": "8be6f100e8fc3f612e0b03c199d01f51d38b953a19343ad0f4cf7a2f7a57f603",
+              "urls": [
+                "https://github.com/OpenStick/OpenStick/releases/download/v1/debian.zip"
+              ]
+            },
+            {
+              "role": "boot",
+              "name": "boot-ufi001c.img",
+              "size": 13588480,
+              "sha256": "a2b527e98a5cee0a4c3cad5099af7ce0648246f19d20d13ef2c168e400c81b33",
+              "urls": [
+                "https://github.com/OpenStick/OpenStick/releases/download/v1/boot-ufi001c.img"
+              ]
+            }
+          ]
+        },
+        {
+          "layer": "device",
+          "version": "0.2.1",
+          "source": "https://github.com/OpenXPlay/OpenXPlay-Hardware/releases/tag/ufi003-device-v0.2.1",
+          "artifacts": [
+            {
+              "role": "bundle",
+              "name": "openxplay-ufi003-device-0.2.1.tar.gz",
+              "size": 2138509,
+              "sha256": "73832aa4406cf38aa888039006e70eb9e97b62aab78463bc8a1c7c3992171c76",
+              "urls": [
+                "https://github.com/OpenXPlay/OpenXPlay-Hardware/releases/download/ufi003-device-v0.2.1/openxplay-ufi003-device-0.2.1.tar.gz"
+              ]
+            }
+          ]
+        },
+        {
+          "layer": "relay",
+          "version": "0.1.6",
+          "source": "https://github.com/OpenXPlay/OpenXPlay-Relay/releases/tag/linux-v0.1.6",
+          "artifacts": [
+            {
+              "role": "deb",
+              "name": "openxplay-relay_0.1.6_arm64.deb",
+              "size": 3281444,
+              "sha256": "65c3e972254fe445e2c8c1666db7c4db30d5893b5f994f1602bd843fa86c1659",
+              "urls": [
+                "https://github.com/OpenXPlay/OpenXPlay-Relay/releases/download/linux-v0.1.6/openxplay-relay_0.1.6_arm64.deb"
+              ]
+            },
+            {
+              "role": "manifest",
+              "name": "openxplay-relay_0.1.6_arm64.manifest.json",
+              "size": 952,
+              "sha256": "d98ebc7d5cc3d048e4d85a06721da4939e4f4c08db741507cad4bc78d135175b",
+              "urls": [
+                "https://github.com/OpenXPlay/OpenXPlay-Relay/releases/download/linux-v0.1.6/openxplay-relay_0.1.6_arm64.manifest.json"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
